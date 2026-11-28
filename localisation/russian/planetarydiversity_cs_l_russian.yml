@@ -1,4 +1,5 @@
 ﻿l_russian:
 
- pd_machine_warform:0 "Машинный разум"
- pd_hive:0 "Рой"
+ pd_machine_warform: "Машинный разум"
+ pd_hive: "Рой"
+ pd_federation_builders: "Строители Федерации"

@@ -1,5 +1,32 @@
 ﻿l_russian:
 
+###Planet-view "can construct" building lists, shown on the rare/uncommon world modifier tooltip in-game
+ pd_unlocks_one_building: "§IМожно построить одно из следующих строений:§!"
+ pd_unlocks_one_zone: "§IМожно построить одну из следующих зон:§!"
+ #Rares
+ pd_megaflora_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_megaflora_mine']\n$t$- ['concept_zone_pd_megaflora_lab']\n$t$- ['concept_zone_pd_megaflora_grid']"
+ pd_petrified_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_petrified_mine']\n$t$- ['concept_zone_pd_petrified_guild']\n$t$- ['concept_zone_pd_petrified_lab']"
+ pd_reef_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_reef_lab']\n$t$- ['concept_zone_pd_reef_guild']\n$t$- ['concept_zone_pd_reef_mine']"
+ pd_archipelago_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_archipelago_foundry']\n$t$- ['concept_zone_pd_archipelago_farm']\n$t$- ['concept_zone_pd_archipelago_resort']"
+ pd_geothermal_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_geothermal_grid']\n$t$- ['concept_zone_pd_geothermal_foundry']\n$t$- ['concept_zone_pd_geothermal_lab']"
+ pd_biolumen_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_biolumen_lab']\n$t$- ['concept_zone_pd_biolumen_resort']\n$t$- ['concept_zone_pd_biolumen_farm']"
+ pd_salt_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_salt_lab']\n$t$- ['concept_zone_pd_salt_foundry']\n$t$- ['concept_zone_pd_salt_mine']"
+ pd_aquifer_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_aquifer_farm']\n$t$- ['concept_zone_pd_aquifer_lab']\n$t$- ['concept_zone_pd_aquifer_resort']"
+ pd_coral_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_coral_resort']\n$t$- ['concept_zone_pd_coral_lab']\n$t$- ['concept_zone_pd_coral_guild']"
+ pd_primal_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_primal_foundry']\n$t$- ['concept_zone_pd_primal_grid']\n$t$- ['concept_zone_pd_primal_mine']"
+ pd_supercontinent_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_supercontinent_farm']\n$t$- ['concept_zone_pd_supercontinent_lab']\n$t$- ['concept_zone_pd_supercontinent_grid']"
+ pd_sinkhole_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_sinkhole_lab']\n$t$- ['concept_zone_pd_sinkhole_mine']\n$t$- ['concept_zone_pd_sinkhole_guild']"
+ pd_storm_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_storm_lab']\n$t$- ['concept_zone_pd_storm_grid']\n$t$- ['concept_zone_pd_storm_mine']"
+ pd_iceberg_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_iceberg_lab']\n$t$- ['concept_zone_pd_iceberg_farm']\n$t$- ['concept_zone_pd_iceberg_foundry']"
+ pd_glaciovolcanic_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_glaciovolcanic_foundry']\n$t$- ['concept_zone_pd_glaciovolcanic_resort']\n$t$- ['concept_zone_pd_glaciovolcanic_mine']"
+ pd_lanthanide_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_lanthanide_mine']\n$t$- ['concept_zone_pd_lanthanide_guild']\n$t$- ['concept_zone_pd_lanthanide_lab']"
+ pd_cryoflora_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_cryoflora_lab']\n$t$- ['concept_zone_pd_cryoflora_guild']\n$t$- ['concept_zone_pd_cryoflora_resort']"
+ pd_lichen_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_lichen_farm']\n$t$- ['concept_zone_pd_lichen_grid']\n$t$- ['concept_zone_pd_lichen_lab']"
+ #Uncommons (one list per group; all climate variants offer the same three)
+ pd_superhab_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_superhab_lab']\n$t$- ['concept_zone_pd_superhab_farm']\n$t$- ['concept_zone_pd_superhab_foundry']"
+ pd_tidally_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_tidally_farm']\n$t$- ['concept_zone_pd_tidally_grid']\n$t$- ['concept_zone_pd_tidally_lab']"
+ pd_cave_buildings_tt: "$pd_unlocks_one_zone$\n$t$- ['concept_zone_pd_cave_grid']\n$t$- ['concept_zone_pd_cave_mine']\n$t$- ['concept_zone_pd_cave_lab']"
+
 ###Modifiers
  #Wet Worlds
  pd_continental: "Континентальный мир"
@@ -133,7 +160,7 @@
  pd_primal: "Первобытный мир"
  pd_primal_desc: "Вулканическая активность этого молодого мира замедлилась, что позволило развиться более сложной флоре и фауне, что, в свою очередь, помогло создать пригодную для дыхания атмосферу и стабилизировать гидросферу."
 
- #Savannah
+ #Savanna
  pd_savannah: "Мир саванны"
  pd_savannah_desc: "Небольшая гидросфера создаёт возможность для коротких влажных сезонов, но если не считать нескольких видов вездесущей травы, то растительность в основном сосредоточена вокруг мелких оазисов."
  pd_steppe: "Степной мир"
@@ -275,7 +302,7 @@
  pd_cold_cave: "Мир ледяных пезер"
  pd_cold_cave_desc: "На этой планете есть обширная сеть ледяных пещер, климат холодный. Строительство под землёй затратно, но выгодно с точки зрения обороны."
  pd_gaia_cave: "Идеальный мир пещер"
- pd_gaia_cave_desc: "Этот идеальный мир пещер обладает азотно-кислородной атмосферой и устойчивой экосистемой. Оптимальные условия для всех известных высших форм жизни на разных широтах. Строительство под землёй затратно, но выгодно с точки зрения обороны.
+ pd_gaia_cave_desc: "Этот идеальный мир пещер обладает азотно-кислородной атмосферой и устойчивой экосистемой. Оптимальные условия для всех известных высших форм жизни на разных широтах. Строительство под землёй затратно, но выгодно с точки зрения обороны."
  pd_arcology_cave: "Пещерный экуменополис"
  pd_arcology_cave_desc: "Этот мир пещер целиком урбанизирован и представляет собой сплошной город. Строительство под землёй затратно, но выгодно с точки зрения обороны."
  pd_nuked_cave: "Опустошённый мир пещер"
@@ -289,7 +316,7 @@
  pd_cold_gaia_world: "Морозный идеальный мир"
  pd_cold_gaia_world_desc: "Этот идеальный морозный мир обладает азотно-кислородной атмосферой и устойчивой экосистемой. Оптимальные условия для всех известных высших форм жизни на разных широтах."
  pd_uncommon_gaia_world: "Идеальный мир"
- pd_uncommongaia_world_desc: "Этот идеальный умеренный мир обладает азотно-кислородной атмосферой и устойчивой экосистемой. Оптимальные условия для всех известных высших форм жизни на разных широтах."
+ pd_uncommon_gaia_world_desc: "Этот идеальный умеренный мир обладает азотно-кислородной атмосферой и устойчивой экосистемой. Оптимальные условия для всех известных высших форм жизни на разных широтах."
 
 ###Arcology/Relic
  pc_pd_nuked_arcology: "Опустошённый реликтовый мир"
@@ -305,8 +332,8 @@
  pd_chthonian_desc: "Эта планета когда-то была газовым гигантом, но её водород-гелиевая атмосфера испарилась, оставив лишь бесплодное металлическое ядро."
  pd_iron: "Железный мир"
  pd_iron_desc: "Планета состоит в основном из богатого железом ядра, мантии практически нет."
- pd_volcanic: "Вулканический мир"
- pd_volcanic_desc: "Высокая геологическая активность на планете вызывает постоянные извержения. Органическая жизнь здесь невозможна. Шлейфы серы могут подниматься над поверхностью на высоту до 500 км."
+ pd_volcano: "Вулканический мир"
+ pd_volcano_desc: "Высокая геологическая активность на планете вызывает постоянные извержения. Органическая жизнь здесь невозможна. Шлейфы серы могут подниматься над поверхностью на высоту до 500 км."
  pd_hydrocarbon: "Углеводородный мир"
  pd_hydrocarbon_desc: "Плотная непрозрачная атмосфера состоит из облаков азота, метана и этана. На этом безжизненном мире можно найти озёра и моря с жидкими углеводородами."
  pd_hot_gas_giant: "Горячий газовый гигант"
@@ -325,7 +352,7 @@
  pd_hothouse_desc: "Каменистый мир с атмосферой, в которой в настоящее время наблюдается парниковый эффект. Смертелен для всех форм жизни."
 
 #Engineered Environment
- decision_engineered_environment_gaia: "Проект 'Скульптор миров'"
+ decision_engineered_environment_gaia: "Проект «Скульптор миров»"
  decision_engineered_environment_gaia_desc: "Мы можем использовать передовые технологии терраформирования, чтобы превратить этот мир в рай, создав в нём оптимальные условия для всех известных высших форм жизни."
  engineered_environment_gaia: "Превосходно спроектированный мир"
  engineered_environment_gaia_desc: "Этот мир был сформирован с помощью передовых технологий терраформирования, и теперь его экосистема имеет оптимальные условия для всех известных высших форм жизни."
@@ -349,3 +376,5 @@
  pd_volcanic_desc: "$pc_volcanic_desc$"
  pd_ash: "$pc_pd_ash$"
  pd_ash_desc: "$pc_pd_ash_desc$"
+ pd_magma: "$pc_pd_magma$"
+ pd_magma_desc: "$pc_pd_magma_desc$"

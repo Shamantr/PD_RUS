@@ -43,7 +43,7 @@
  mod_pc_pd_moss_habitability: "Приспособленность к континентальным мирам"
  trait_pc_pd_moss_preference: "Предпочтение континентальных миров"
  trait_pc_pd_moss_preference_desc: "$trait_pc_arctic_preference_desc$"
-  pc_pd_marsh: "Мир заливных лугов"
+ pc_pd_marsh: "Мир заливных лугов"
  pc_pd_marsh_desc: "Каменистый мир, поверхность которого покрыта солёными болотистыми лугами. Водоёмы простираются вплоть до горизонта, а местная растительность фильтрует подводные течения и укрепляет почву."
  pc_pd_marsh_adj: "болотистая"
  mod_pc_pd_marsh_habitability: "Приспособленность к континентальным мирам"
@@ -347,7 +347,7 @@
  trait_pc_pd_superbloom_preference_desc: "$trait_pc_arctic_preference_desc$"
 
 
-#Savannah
+#Savanna
  pc_pd_steppe: "Степной мир"
  pc_pd_steppe_desc: "Сухой, каменистый мир с азотно-кислородной атмосферой. На этой полупустыне есть холмы и равнины, покрывающие большую часть поверхности. Здесь почти не растут деревья, но осадков хватает для роста кустарников и травы."
  pc_pd_steppe_adj: "степная"
@@ -379,7 +379,7 @@
  trait_pc_pd_aspen_preference: "Предпочтение миров саванны"
  trait_pc_pd_aspen_preference_desc: "$trait_pc_arctic_preference_desc$"
  pc_pd_sandstone: "Песчаниковый мир"
- pc_pd_sandstone_desc: "Сухой и каменистый мир с азотно-кислородной атмосферой, с обширными лугами и песчаниковыми пластами, испещрёнными постоянными ветрами. Его гидросфера поддерживает жизнестойкие травы, которые приспособились к суровой среде."
+ pc_pd_sandstone_desc: "Сухой и каменистый мир с азотно-кислородной атмосферой, обширными лугами и песчаниковыми пластами, испещрёнными постоянными ветрами. Его гидросфера поддерживает жизнестойкие травы, которые приспособились к суровой среде."
  pc_pd_sandstone_adj: "песчаниковая"
  mod_pc_pd_sandstone_habitability: "Приспособленность к мирам саванны"
  trait_pc_pd_sandstone_preference: "Предпочтение миров саванны"
@@ -543,7 +543,7 @@
  trait_pc_pd_ravine_preference: "Предпочтение высокогорных миров"
  trait_pc_pd_ravine_preference_desc: "$trait_pc_arctic_preference_desc$"
  pc_pd_glaciovolcanic: "Ледниково-вулканический мир"
- pc_pd_glaciovolcanic_desc: "Гористый, замерзший мир с азотно-кислородной атмосферой. Если бы не высокий уровень вулканической активности этой планеты, она была бы ледниковым миром, но вместо этого многочисленные вулканы создают горячие озёра, в которых обитает выносливая жизнь."
+ pc_pd_glaciovolcanic_desc: "Гористый, замёрзший мир с азотно-кислородной атмосферой. Если бы не высокий уровень вулканической активности этой планеты, она была бы ледниковым миром, но вместо этого многочисленные вулканы создают горячие озёра, в которых обитает выносливая жизнь."
  pc_pd_glaciovolcanic_adj: "ледо-вулканическая"
  mod_pc_pd_glaciovolcanic_habitability: "Приспособленность к высокогорным мирам"
  trait_pc_pd_glaciovolcanic_preference: "Предпочтение высокогорных миров"
@@ -625,7 +625,7 @@
 
 ###Superhabitable
  pc_pd_wet_superhabitable: "Умеренная суперземля"
- pc_pd_wet_superhabitable_desc: "Каменистый мир с азотно-кислородной атмосферой. Эта суперземля сохранила большую часть своего газа при формировании, поэтому имеет более плотную атмосферу со средней температурой около 25 градусов Цельсия. Это также повлияло на уменьшение глубины океанических бассейнов, что способствует развитию морской жизни. Растительный и животный мир процветает на этой планете, и ее условия подходят для развития жизни."
+ pc_pd_wet_superhabitable_desc: "Каменистый мир с азотно-кислородной атмосферой. Эта суперземля сохранила большую часть своего газа при формировании, поэтому имеет более плотную атмосферу со средней температурой около 25 градусов Цельсия. Это также повлияло на уменьшение глубины океанических бассейнов, что способствует развитию морской жизни. Растительный и животный мир процветает на этой планете, и её условия подходят для развития жизни."
  pc_pd_wet_superhabitable_adj: "суперземная"
  mod_pc_pd_wet_superhabitable_habitability: "Приспособленность к умеренным суперземлям"
  trait_pc_pd_wet_superhabitable_preference: "Предпочтение умеренных суперземель"
@@ -698,25 +698,25 @@
 ###Cave
  pc_pd_cold_cave: "Мир ледяных пещер"
  pc_pd_cold_cave_desc: "Каменистый мир с азотно-кислородной атмосферой. Из-за слабого магнитного поля большая часть поверхности этого мира представляет собой бесплодную скалу. Под поверхностью находятся бескрайние пещеры, покрытые льдом, что поддерживает местные лишайники и мхи."
- pc_pd_cold_cave_adj: "пещеристая"
+ pc_pd_cold_cave_adj: "испещрённая"
  mod_pc_pd_cold_cave_habitability: "Приспособленность к мирам ледяных пещер"
  trait_pc_pd_cold_cave_preference: "Предпочтение миров ледяных пещер"
  trait_pc_pd_cold_cave_preference_desc: "$trait_pc_arctic_preference_desc$"
  pc_pd_dry_cave: "Мир сухих пещер"
  pc_pd_dry_cave_desc: "Каменистый мир с азотно-кислородной атмосферой. Из-за слабого магнитного поля большая часть поверхности этого мира представляет собой бесплодную скалу. Под поверхностью находятся бескрайние пещеры из песчаника, которые поддерживают слабую гидросферу и выносливую флору."
- pc_pd_dry_cave_adj: "пещеристая"
+ pc_pd_dry_cave_adj: "испещрённая"
  mod_pc_pd_dry_cave_habitability: "Приспособленность к мирам сухих пещер"
  trait_pc_pd_dry_cave_preference: "Предпочтение миров сухих пещер"
  trait_pc_pd_dry_cave_preference_desc: "$trait_pc_arctic_preference_desc$"
  pc_pd_wet_cave: "Мир сырых пещер"
  pc_pd_wet_cave_desc: "Каменистый мир с азотно-кислородной атмосферой. Из-за слабого магнитного поля большая часть поверхности этого мира представляет собой бесплодную скалу. Под поверхностью находится бесконечная череда полостей с богатой гидросферой, включая подземные реки и океаны."
- pc_pd_wet_cave_adj: "пещеристая"
+ pc_pd_wet_cave_adj: "испещрённая"
  mod_pc_pd_wet_cave_habitability: "Приспособленность к мирам сырых пещер"
  trait_pc_pd_wet_cave_preference: "Предпочтение миров сырых пещер"
  trait_pc_pd_wet_cave_preference_desc: "$trait_pc_arctic_preference_desc$"
  pc_pd_gaia_cave: "Идеальный мир пещер"
  pc_pd_gaia_cave_desc: "Пещерный идеальный, умеренный мир с азотно-кислородной атмосферой и устойчивой экосистемой. Из-за слабого магнитного поля большая часть поверхности этого мира представляет собой бесплодную скалу, но в пещерах на разных широтах созданы оптимальные условия для всех известных высших форм жизни."
- pc_pd_gaia_cave_adj: "пещеристая"
+ pc_pd_gaia_cave_adj: "испещрённая"
  mod_pc_pd_gaia_cave_habitability: "Приспособленность к идеальным мирам пещер"
  trait_pc_pd_gaia_cave_preference: "Предпочтение идеальных миров пещер"
  trait_pc_pd_gaia_cave_preference_desc: "$trait_pc_arctic_preference_desc$"
@@ -740,14 +740,20 @@
  pc_ethane_ocean_desc: "Каменистая планета с плотной атмосферой, смертельно опасной для всех известных высших форм жизни. Поверхность покрыта жидким этановым океаном."
  pc_diamond: "Алмазный мир"
  pc_diamond_desc: "Бесплодный каменистый мир с тонкой или отсутствующей атмосферой. Поверхность покрыта кратерами от метеоритных ударов и полностью лишена жизни. Благодаря высокому содержанию углерода, высоким температурам и давлению на планете большая часть этого мира превратилась в алмазы."
- pc_volcanic: "Вулканический мир"
- pc_volcanic_desc: "Каменистый мир, покрытый вулканами. Атмосфера разрежена или отсутствует, а высокая геологическая активность изнутри вызывает постоянные извержения. На планете такого типа не может существовать органическая жизнь. Шлейфы серы могут подниматься над поверхностью на высоту до 500 км."
+ pc_volcanic_pd: "Вулканический мир"
+ pc_volcanic_pd_desc: "Каменистый мир, покрытый вулканами. Атмосфера разрежена или отсутствует, а высокая геологическая активность изнутри вызывает постоянные извержения. На планете такого типа не может существовать органическая жизнь. Шлейфы серы могут подниматься над поверхностью на высоту до 500 км."
  pc_pd_ash: "Пепельный мир"
  pc_pd_ash_desc: "Каменистый мир с атмосферой, насыщенной серой, и широкими пустошами остывшего базальта, погребёнными под толщей вулканического пепла. В местах геотермальной активности на поверхность среди пепельных дюн спящих вулканов пробиваются отдельные озёра лавы и медленно текущие потоки. Выжить здесь могут лишь экстремофилы."
  pc_pd_ash_adj: "пепельная"
  mod_pc_pd_ash_habitability: "Приспособленность к вулканическим мирам"
  trait_pc_pd_ash_preference: "Предпочтение вулканических миров"
  trait_pc_pd_ash_preference_desc: "$trait_pc_arctic_preference_desc$"
+ pc_pd_magma: "Магмовый мир"
+ pc_pd_magma_desc: "Расплавленный мир, почти полностью покрытый океанами лавы, посреди которых изредка встречаются застывшие вулканические островки. Постоянные извержения и вялотекущие потоки лавы постоянно изменяют облик планеты по мере истечения горячей магмы на поверхность. Выжить здесь могут лишь экстремофилы."
+ pc_pd_magma_adj: "магмовая"
+ mod_pc_pd_magma_habitability: "Приспособленность к вулканическим мирам"
+ trait_pc_pd_magma_preference: "Предпочтение вулканических миров"
+ trait_pc_pd_magma_preference_desc: "$trait_pc_arctic_preference_desc$"
  pc_chthonian: "Хтонический мир"
  pc_chthonian_desc: "Бесплодный каменистый мир с тонкой или отсутствующей атмосферой. Поверхность покрыта кратерами от метеоритных ударов и полностью лишена жизни. Эта планета когда-то была газовым гигантом, но её водород-гелиевая атмосфера испарилась, оставив лишь бесплодное металлическое ядро."
  pc_hot_gas_giant: "Горячий газовый гигант"
@@ -770,57 +776,58 @@
  pd_tooltip_alloys: "£alloys£ §YСплавы§! от £job_foundry£ металлургов"
  pd_tooltip_culture: "Даёт дополнительные должности £mod_job_culture_worker_add£ §Yработников культуры§!"
  pd_researcher_ending: "§YИсследования§! от £job_researcher£ исследователей"
- rare_building_warning: "Можно построить одно из трёх строений, дающее:"
+ rare_building_warning: "Можно построить одно из трёх строений:"
+ rare_zone_warning: "Можно построить одну из трёх зон:"
  #Megaflora`
- pc_pd_megaflora_tooltip: "§YМиры мегафлоры§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+2§!\n- £district£ §Y$district_generator_plural$§!: §G+2§!\n- Стоимость постройки строений и районов: §R+20%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_minerals$\n$t$- $pd_tooltip_energy$\n$t$- £society£ £engineering£ $pd_researcher_ending$"
+ pc_pd_megaflora_tooltip: "§YМиры мегафлоры§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+2§!\n- £district£ §Y$district_generator_plural$§!: §G+2§!\n- Стоимость постройки строений и районов: §R+20%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_megaflora_mine']\n$t$- ['concept_zone_pd_megaflora_lab']\n$t$- ['concept_zone_pd_megaflora_grid']"
  #Petrified Woods
- pc_pd_petrified_tooltip: "§YМиры окаменелых лесов§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+4§!\n- Стоимость постройки строений и районов: §R+10%§!\n- Жильё: §R-10%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_minerals$\n$t$- $pd_tooltip_consumer_goods$\n$t$- £society£ £engineering£ $pd_researcher_ending$"
+ pc_pd_petrified_tooltip: "§YМиры окаменелых лесов§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+4§!\n- Стоимость постройки строений и районов: §R+10%§!\n- Жильё: §R-10%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_petrified_mine']\n$t$- ['concept_zone_pd_petrified_guild']\n$t$- ['concept_zone_pd_petrified_lab']"
  #Reef
- pc_pd_reef_tooltip: "§YМиры рифов§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+4§!\n- Стоимость постройки строений и районов: §R+10%§!\n- Жильё: §R-10%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_minerals$\n$t$- $pd_tooltip_consumer_goods$\n$t$- £society£ £engineering£ $pd_researcher_ending$"
+ pc_pd_reef_tooltip: "§YМиры рифов§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+4§!\n- Стоимость постройки строений и районов: §R+10%§!\n- Жильё: §R-10%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_reef_lab']\n$t$- ['concept_zone_pd_reef_guild']\n$t$- ['concept_zone_pd_reef_mine']"
  #Archipelago
- pc_pd_archipelago_tooltip: "§YМиры архипелагов§! - это ['concept_pd_rares']\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Стоимость постройки строений и районов: §R+10%§! \n- Содержание строений и районов: §R+10%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_alloys$\n$t$- $pd_tooltip_food$\n$t$- $pd_tooltip_culture$"
+ pc_pd_archipelago_tooltip: "§YМиры архипелагов§! - это ['concept_pd_rares']\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Стоимость постройки строений и районов: §R+10%§! \n- Содержание строений и районов: §R+10%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_archipelago_foundry']\n$t$- ['concept_zone_pd_archipelago_farm']\n$t$- ['concept_zone_pd_archipelago_resort']"
  #Geothermal
- pc_pd_geothermal_tooltip: "§YГеотермальные миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_generator_plural$§!: §G+4§!\n- Стоимость постройки строений и районов: §R+10%§! \n- Жильё: §R-10%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_energy$\n$t$- $pd_tooltip_alloys$\n$t$- £engineering£ $pd_researcher_ending$"
+ pc_pd_geothermal_tooltip: "§YГеотермальные миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_generator_plural$§!: §G+4§!\n- Стоимость постройки строений и районов: §R+10%§! \n- Жильё: §R-10%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_geothermal_grid']\n$t$- ['concept_zone_pd_geothermal_foundry']\n$t$- ['concept_zone_pd_geothermal_lab']"
  #Biolumen
- pc_pd_biolumen_tooltip: "§YБиолюминесцентные миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Иммиграция: §G+25%§!\n- Жильё: §R-10%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_food$\n$t$- £society£ $pd_researcher_ending$\n$t$- $pd_tooltip_culture$"
+ pc_pd_biolumen_tooltip: "§YБиолюминесцентные миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Иммиграция: §G+25%§!\n- Жильё: §R-10%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_biolumen_lab']\n$t$- ['concept_zone_pd_biolumen_resort']\n$t$- ['concept_zone_pd_biolumen_farm']"
  #Salt
- pc_pd_salt_tooltip: "§YСоляные миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+6§!\n- £district£ §Y$district_farming_plural$§!: §R-2§!\n- Пригодность: §R-20%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_minerals$\n$t$- $pd_tooltip_alloys$\n$t$- £engineering£ $pd_researcher_ending$"
+ pc_pd_salt_tooltip: "§YСоляные миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+6§!\n- £district£ §Y$district_farming_plural$§!: §R-2§!\n- Пригодность: §R-20%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_salt_lab']\n$t$- ['concept_zone_pd_salt_foundry']\n$t$- ['concept_zone_pd_salt_mine']"
  #Aquifer
- pc_pd_aquifer_tooltip: "§YВодоносные миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Жильё: §R-20%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_food$\n$t$- £society£ $pd_researcher_ending$\n$t$- $pd_tooltip_culture$"
+ pc_pd_aquifer_tooltip: "§YВодоносные миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Жильё: §R-20%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_aquifer_farm']\n$t$- ['concept_zone_pd_aquifer_lab']\n$t$- ['concept_zone_pd_aquifer_resort']"
  #Coral
- pc_pd_coral_tooltip: "§YМиры кораллов§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+4§!\n- Пригодность: §R-10%§!\n- Жильё: §R-10%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_consumer_goods$\n$t$- £society£ £engineering£ $pd_researcher_ending$\n$t$- $pd_tooltip_culture$"
+ pc_pd_coral_tooltip: "§YМиры кораллов§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+4§!\n- Пригодность: §R-10%§!\n- Жильё: §R-10%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_coral_resort']\n$t$- ['concept_zone_pd_coral_lab']\n$t$- ['concept_zone_pd_coral_guild']"
  #Primal
- pc_pd_primal_tooltip: "§YПервобытные миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_generator_plural$§!: §G+4§!\n- Стоимость постройки строений и районов: §R+10%§!\n- Содержание строений и районов: §R+10%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_alloys$\n$t$- $pd_tooltip_energy$\n$t$- $pd_tooltip_minerals$"
+ pc_pd_primal_tooltip: "§YПервобытные миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_generator_plural$§!: §G+4§!\n- Стоимость постройки строений и районов: §R+10%§!\n- Содержание строений и районов: §R+10%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_primal_foundry']\n$t$- ['concept_zone_pd_primal_grid']\n$t$- ['concept_zone_pd_primal_mine']"
  #Supercontinent
- pc_pd_supercontinent_tooltip: "§YСуперконтинентальные миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Жильё: §R-10%§!\n- Содержание строений и районов: §R+10%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_food$\n$t$- $pd_tooltip_energy$\n$t$- £physics£ £engineering£ $pd_researcher_ending$"
+ pc_pd_supercontinent_tooltip: "§YСуперконтинентальные миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Жильё: §R-10%§!\n- Содержание строений и районов: §R+10%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_supercontinent_farm']\n$t$- ['concept_zone_pd_supercontinent_lab']\n$t$- ['concept_zone_pd_supercontinent_grid']"
  #Sinkhole
- pc_pd_sinkhole_tooltip: "§YКарстовые миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+4§!\n- Жильё: §G10%§! \n- Стоимость постройки строений и районов: §R+15%§!\n- Содержание строений и районов: §R+15%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_minerals$\n$t$- $pd_tooltip_energy$\n$t$- £physics£ £engineering£ $pd_researcher_ending$"
+ pc_pd_sinkhole_tooltip: "§YКарстовые миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+4§!\n- Жильё: §G10%§! \n- Стоимость постройки строений и районов: §R+15%§!\n- Содержание строений и районов: §R+15%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_sinkhole_lab']\n$t$- ['concept_zone_pd_sinkhole_mine']\n$t$- ['concept_zone_pd_sinkhole_guild']"
  #Storm
- pc_pd_storm_tooltip: "§YМиры штормов§! - это ['concept_pd_rares']\n- £district£ §Y$district_generator_plural$§!: §G+6§!\n- £district£ §Y$district_farming_plural$§!: §R-2§!\n- Стоимость постройки строений и районов: §R+10%§!\n- Жильё: §R-10%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_minerals$\n$t$- $pd_tooltip_energy$\n$t$- £society£ £engineering£ $pd_researcher_ending$"
+ pc_pd_storm_tooltip: "§YМиры штормов§! - это ['concept_pd_rares']\n- £district£ §Y$district_generator_plural$§!: §G+6§!\n- £district£ §Y$district_farming_plural$§!: §R-2§!\n- Стоимость постройки строений и районов: §R+10%§!\n- Жильё: §R-10%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_storm_lab']\n$t$- ['concept_zone_pd_storm_grid']\n$t$- ['concept_zone_pd_storm_mine']"
  #Iceberg
- pc_pd_iceberg_tooltip: "§YМиры айсбергов§! - это ['concept_pd_rares']\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Стоимость постройки строений и районов: §R+10%§!\n- Жильё: §R-10%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_alloys$\n$t$- $pd_tooltip_food$\n$t$- £physics£ £society£ $pd_researcher_ending$"
+ pc_pd_iceberg_tooltip: "§YМиры айсбергов§! - это ['concept_pd_rares']\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Стоимость постройки строений и районов: §R+10%§!\n- Жильё: §R-10%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_iceberg_lab']\n$t$- ['concept_zone_pd_iceberg_farm']\n$t$- ['concept_zone_pd_iceberg_foundry']"
  #Glaciovolcanic
- pc_pd_glaciovolcanic_tooltip: "§YЛедниково-вулканические миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+2§!\n- £district£ §Y$district_generator_plural$§!: §G+2§!\n- Пригодность: §R-10%§!\n- Жильё: §R-10%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_alloys$\n$t$- $pd_tooltip_minerals$\n$t$- $pd_tooltip_culture$"
+ pc_pd_glaciovolcanic_tooltip: "§YЛедниково-вулканические миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+2§!\n- £district£ §Y$district_generator_plural$§!: §G+2§!\n- Пригодность: §R-10%§!\n- Жильё: §R-10%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_glaciovolcanic_foundry']\n$t$- ['concept_zone_pd_glaciovolcanic_resort']\n$t$- ['concept_zone_pd_glaciovolcanic_mine']"
  #Lanthanide
- pc_pd_lanthanide_tooltip: "§YЛантанидные миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+4§!\n- Стоимость постройки строений и районов: §R+10%§!\n- Содержание строений и районов: §R+10%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_minerals$\n$t$- $pd_tooltip_consumer_goods$\n$t$- £physics£ £engineering£ $pd_researcher_ending$"
+ pc_pd_lanthanide_tooltip: "§YЛантанидные миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_mining_plural$§!: §G+4§!\n- Стоимость постройки строений и районов: §R+10%§!\n- Содержание строений и районов: §R+10%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_lanthanide_mine']\n$t$- ['concept_zone_pd_lanthanide_guild']\n$t$- ['concept_zone_pd_lanthanide_lab']"
  #Cryoflora
- pc_pd_cryoflora_tooltip: "§YМиры криофлоры§! - это ['concept_pd_rares']\n- £district£ §Y$district_generator_plural$§!: §G+4§!\n- Пригодность: §R-20%§!\n- Счастье: §G+10%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_consumer_goods$\n$t$- £physics£ £society£ $pd_researcher_ending$\n$t$- $pd_tooltip_culture$"
+ pc_pd_cryoflora_tooltip: "§YМиры криофлоры§! - это ['concept_pd_rares']\n- £district£ §Y$district_generator_plural$§!: §G+4§!\n- Пригодность: §R-20%§!\n- Счастье: §G+10%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_cryoflora_lab']\n$t$- ['concept_zone_pd_cryoflora_guild']\n$t$- ['concept_zone_pd_cryoflora_resort']"
  #Lichen
- pc_pd_lichen_tooltip: "§YЛишайниковые миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_farming_plural$§!: §G+6§!\n- £district£ §Y$district_mining_plural$§!: §R-2§!\n- Пригодность: §G+10%§!\n- Содержание строений и районов: §R+20%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_food$\n$t$- $pd_tooltip_energy$\n$t$- £society£ $pd_researcher_ending$"
+ pc_pd_lichen_tooltip: "§YЛишайниковые миры§! - это ['concept_pd_rares']\n- £district£ §Y$district_farming_plural$§!: §G+6§!\n- £district£ §Y$district_mining_plural$§!: §R-2§!\n- Пригодность: §G+10%§!\n- Содержание строений и районов: §R+20%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_lichen_farm']\n$t$- ['concept_zone_pd_lichen_grid']\n$t$- ['concept_zone_pd_lichen_lab']"
 
  #Uncommon Concepts
  concept_pd_uncommon: "Необычная планета"
  concept_pd_uncommons: "необычные планеты"
  concept_pd_uncommons_desc: "- Пригодность ниже, чем у обычных планет\n- Низкие шансы на появление\n- Есть уникальные кандидаты на терраформирование\n- Есть специальные планетарные модификаторы\n- Есть строения, которые могут быть улучшены после изучения технологий\n- Гарантированно пригодные миры могут появится с тем же классом"
 
- ###Maybe one day with autoconcepts - pc_pd_superhabitable_tooltip: "§YSuperhabitable Worlds§! are ['concept_pd_uncommons']\n- Planet size is between §G31-35§!\n- Habitability bonuses on other §YSuperhabitable Worlds§!\n- Can only be §YTerraformed§! between other §YSuperhabitable Worlds§!\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Pop Growth Speed: §G+10%§!\n- Building and District Cost: §R+25%§!\n- Habitability: §R-20%§!\n- $rare_building_warning$\n$t$- ['building:building_superhab_lab']\n$t$- ['building:building_superhab_farm']\n$t$- ['building:building_superhab_foundry']"
+ ###Maybe one day with autoconcepts - pc_pd_superhabitable_tooltip: "§YSuperhabitable Worlds§! are ['concept_pd_uncommons']\n- Planet size is between §G31-35§!\n- Habitability bonuses on other §YSuperhabitable Worlds§!\n- Can only be §YTerraformed§! between other §YSuperhabitable Worlds§!\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Pop Growth Speed: §G+10%§!\n- Building and District Cost: §R+25%§!\n- Habitability: §R-20%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_superhab_lab']\n$t$- ['concept_zone_pd_superhab_farm']\n$t$- ['concept_zone_pd_superhab_foundry']"
 
  #Uncommon Tooltips
- pc_pd_superhabitable_tooltip: "§YСуперземли§! - это ['concept_pd_uncommons']\n- Размер в диапазоне §G31-35§!\n- Другие §Yсуперземли§! имеют повышенную пригодность при наличии приспособленности\n- Могут быть §Yтерраформированы§! только в другие §Yсуперземли§!\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Скорость роста населения: §G+10%§!\n- Стоимость постройки строений и районов: §R+25%§!\n- Пригодность: §R-20%§!\n- $rare_building_warning$\n$t$- £society£ $pd_researcher_ending$\n$t$- $pd_tooltip_food$\n$t$- $pd_tooltip_alloys$"
+ pc_pd_superhabitable_tooltip: "§YСуперземли§! - это ['concept_pd_uncommons']\n- Размер в диапазоне §G31-35§!\n- Другие §Yсуперземли§! имеют повышенную пригодность при наличии приспособленности\n- Могут быть §Yтерраформированы§! только в другие §Yсуперземли§!\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Скорость роста поселений: §G+10%§!\n- Стоимость постройки строений и районов: §R+25%§!\n- Пригодность: §R-20%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_superhab_lab']\n$t$- ['concept_zone_pd_superhab_farm']\n$t$- ['concept_zone_pd_superhab_foundry']"
  #Tidally Locked
- pc_pd_tidally_locked_tooltip: "§YМиры синхронного вращения§! - это ['concept_pd_uncommons']\n- Другие §Yмиры синхронного вращения§! имеют повышенную пригодность при наличии приспособленности\n- Могут быть §Yтерраформированы§! только в другие §Yмиры синхронного вращения§!\n- £district£ §Y$district_generator_plural$§!: §G+4§!\n- Максимум районов: §R-30%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_energy$\n$t$- $pd_tooltip_food$\n$t$- £physics£ £society£ $pd_researcher_ending$"
+ pc_pd_tidally_locked_tooltip: "§YМиры синхронного вращения§! - это ['concept_pd_uncommons']\n- Другие §Yмиры синхронного вращения§! имеют повышенную пригодность при наличии приспособленности\n- Могут быть §Yтерраформированы§! только в другие §Yмиры синхронного вращения§!\n- £district£ §Y$district_generator_plural$§!: §G+4§!\n- Максимум районов: §R-30%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_tidally_farm']\n$t$- ['concept_zone_pd_tidally_grid']\n$t$- ['concept_zone_pd_tidally_lab']"
  #Cave
- pc_pd_cave_tooltip: "§YМиры пещер§! - это ['concept_pd_uncommons']\n- Другие §Yмиры пещер§! имеют повышенную пригодность при наличии приспособленности\n- Могут быть §Yтерраформированы§! только в другие §Yмиры пещер§!\n- £district£ §Y$district_mining_plural$§!: §G+4§!\n- Урон от орбитальной бомбардировки: §G-30%§!\n- Скорость роста поселений литоидов: §G+10%§!\n- Скорость роста органических поселений не-литоидов: §R-10%§!\n- Стоимость постройки строений и районов: §R10%§!\n- $rare_building_warning$\n$t$- $pd_tooltip_energy$\n$t$- $pd_tooltip_minerals$\n$t$- £engineering£ $pd_researcher_ending$"
+ pc_pd_cave_tooltip: "§YМиры пещер§! - это ['concept_pd_uncommons']\n- Другие §Yмиры пещер§! имеют повышенную пригодность при наличии приспособленности\n- Могут быть §Yтерраформированы§! только в другие §Yмиры пещер§!\n- £district£ §Y$district_mining_plural$§!: §G+4§!\n- Урон от орбитальной бомбардировки: §G-30%§!\n- Скорость роста поселений литоидов: §G+10%§!\n- Скорость роста органических поселений не-литоидов: §R-10%§!\n- Стоимость постройки строений и районов: §R+10%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_cave_grid']\n$t$- ['concept_zone_pd_cave_mine']\n$t$- ['concept_zone_pd_cave_lab']"
 
 ### PD Relic Worlds
  pc_nuked_relic: "Опустошённый реликтовый мир"

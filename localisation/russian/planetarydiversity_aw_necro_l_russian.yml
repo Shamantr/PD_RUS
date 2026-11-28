@@ -63,6 +63,9 @@
  ap_pd_necro_worlds_desc: "Наш мир жаждет стать просторным храмом, в котором будет звучать шёпот нашего наследия, во веки веков."
  allow_necro_worlds: "§HРешение:§! $decision_pd_aw_necro_planet$"
  describe_necro_worlds: "Открывает оружие колосса: §YНекро-луч§! §R(требуется бонус за стремление §Y$ap_colossus$§!)§!."
+ concept_pd_necro_empire: "Империя некроидов"
+ concept_pd_necro_empires: "Империи некроидов"
+ concept_pd_necro_empire_desc: "$concept_pd_necro_empire$ - это государства со следующими этиками, происхождениями и бонусами за стремления:\n- ['civic:civic_memorialist']$NEW_LINE$- ['civic:civic_death_cult']$NEW_LINE$- ['civic:civic_death_cult_corporate']$NEW_LINE$- ['civic:civic_permanent_employment']$NEW_LINE$- ['civic:civic_reanimated_armies']$NEW_LINE$- ['civic:civic_hive_cordyceptic_drones']$NEW_LINE$- ['civic:civic_hive_memorialist']$NEW_LINE$- ['civic:civic_machine_memorialist']$NEW_LINE$- ['civic:origin_necrophage']$NEW_LINE$- ['ascension_perk:ap_mechromancy']"
 
 #Necropolis District
  district_pd_aw_necro: "Район Некрополя"
@@ -93,3 +96,7 @@
  opinion_pd_necro_my_world: "Завершили некроформинг нашего мира"
  opinion_pd_necro_a_primitive_world: "Завершили некроформинг примитивного мира"
  opinion_pd_necro_a_primitive_world_phile: "$opinion_cracked_a_primitive_world_phile$"
+
+#Necropolis Deposit
+ d_pd_necro_deposit: "Вечные шпили"
+ d_pd_necro_deposit_desc: "Будучи свидетельством нашего наследия, эти шпили притягивают преданных служителей со всех уголков нашей империи. Это символ наших традиций, которые должны сохраниться во веки веков."

@@ -1,0 +1,5 @@
+﻿l_russian:
+ # Name stubs so PD main's pd_floating/pd_crystal/pd_biosynth modifier stubs have loc when the Unique Worlds submod isn't loaded. Real loc ships in that submod.
+ pd_floating: "Мир парящих островов"
+ pd_crystal: "Мир кристаллов"
+ pd_biosynth: "Биосинтетический мир"

@@ -1,0 +1,41 @@
+﻿l_russian:
+
+ # PD MA arcology specialization subtitles, driven by triggered_name on the overridden swap districts (pd_arcology_swap_overrides.txt) and on district_pd_garden_arcology_urban_1.
+
+ # Garden urban_1 (unique flavor district)
+ pd_garden_urban_1_preserve: "Природоохранная зона"
+
+ # Garden arcology specializations
+ pd_garden_arcology_research: "Станция полевых исследований"
+ pd_garden_arcology_research_physics: "Изучение атмосферы"
+ pd_garden_arcology_research_society: "Экокультурные исследования"
+ pd_garden_arcology_research_engineering: "Проектирование среды обитания"
+ pd_garden_arcology_unity: "Парки и зоны отдыха"
+ pd_garden_arcology_unity_spiritualist: "Священная роща"
+ pd_garden_arcology_unity_bio_trophy: "Райское крыло"
+ pd_garden_arcology_trade: "Бюро экотуризма"
+
+ # Fortress urban_1 (unique flavor district)
+ pd_fortress_urban_1_command_nexus: "Стратегическое командование"
+
+ # Fortress arcology specializations
+ pd_fortress_arcology_fortress: "Квартал-оплот"
+ pd_fortress_arcology_foundry: "Цех по производству аммуниции"
+ pd_fortress_arcology_research: "Отдел боевых исследований"
+ pd_fortress_arcology_research_physics: "Оружейные лаборатории"
+ pd_fortress_arcology_research_engineering: "Осадная инженерия"
+ pd_fortress_arcology_research_society: "Разработка стратегических доктрин"
+ pd_fortress_arcology_unity_spiritualist: "Военная кафедра"
+
+ # Commercial urban_1 (unique flavor district)
+ pd_commercial_urban_1_trade_market: "Гиперобменник"
+
+ # Commercial arcology specializations
+ pd_commercial_arcology_trade: "Торговый центр"
+ pd_commercial_arcology_factory: "Лёгкая промышленность"
+ pd_commercial_arcology_research: "Исследования рынка"
+ pd_commercial_arcology_research_physics: "Лаборатория анализа частиц"
+ pd_commercial_arcology_research_engineering: "Инновационная продукция"
+ pd_commercial_arcology_research_society: "Институт экономики"
+ pd_commercial_arcology_unity: "Кабинеты высшего руководства"
+ pd_commercial_arcology_unity_spiritualist: "Священные рынки"
