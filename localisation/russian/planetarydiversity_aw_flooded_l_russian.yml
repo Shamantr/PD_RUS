@@ -14,10 +14,11 @@
  decision_pd_aw_unflood_habitat: "Осушить орбитальное поселение"
  decision_pd_aw_unflood_habitat_desc: "Это орбитальное поселение прекрасно, но может стать для нас идеальным. Если мы его осушим, оно прекрасно подойдёт для сухопутных видов."
  decision_pd_aw_flood_habitat_tooltip: "Пригодность: §R-20%§!\nСоответствует §Yокеаническому§! миру для §Yаквоидов§!.\nЛёд будет добываться в системе, космическая база которой обладает модулем §Y$sm_ice_mining_station$§!."
+ ap_hydrocentric_tooltip:3 "Позволяет строить §Yстанции по добыче льда§! на космических базах, открывающие решения:\n    - §Y$decision_pd_aw_flood_planet$§! на: §Yокеанических§!, §Yидеальных§!, §Yреликтовых§! мирах, §Yмирах машин§!, §Yмирах-ульях§! и §Yэкуменополисах§!\n    - §Y$decision_flood_habitat$§! на §Yорбитальных поселениях§!\n    - §Y$decision_pd_aw_flood_ringworld$§! §Yна мирах-кольцах§!\n§RВсе остальные классы планет и тел затопить нельзя.§!\nРасы с признаком §Y$trait_aquatic$§! или §Y$trait_robot_aquatic$§! получают на 50% больше преимуществ при проживании на §Yокеанических§! мирах, но штрафы за проживание на мирах, отличных от §Yвлажных§, увеличиваются таким же образом."
 
  flooded_habitat: "Затопленное орбитальное поселение"
  flooded_habitat_desc: "Залитое водой, это орбитальное поселение идеально подходит для аквоидов."
- pd_aw_flooded_planet_tooltip: "$MOD_PLANET_MAX_DISTRICTS_ADD$: §G+3§!\n$MOD_LOGISTIC_GROWTH_MULT$: §G+10%§!\n$mod_planet_jobs_produces_mult$: §G+5%§!\nПригодность для §Yне-аквоидов§!: §R-20%§!"
+ pd_aw_flooded_planet_tooltip: "$MOD_PLANET_MAX_DISTRICTS_ADD$: §G+3§!\n$MOD_LOGISTIC_GROWTH_MULT$: §G+10%§!\n$mod_planet_jobs_produces_mult$: §G+5%§!\nПригодность для §Yне-аквоидов§!: §R-20%§!\n$MOD_PLANET_ORBITAL_BOMBARDMENT_DAMAGE$: §G-10%§!"
 
  pd_aw_flooded_planet: "Затопленный мир"
  pd_aw_flooded_planet_desc: "Эта океаническая планета идеально подходит для аквоидов или прочих приспособленных для жизни под водой."

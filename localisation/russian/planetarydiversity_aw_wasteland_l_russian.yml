@@ -3,9 +3,12 @@
 ###Wasteland Planets
 #AP
  ap_pd_wasteland_worlds: "Неудержимая промышленность"
- ap_pd_wasteland_worlds_desc: "Стремясь к безудержной производительности, мы должны отбросить экологические ограничения, чтобы раскрыть истинный промышленный потенциал планеты."
+ ap_pd_wasteland_worlds_desc: "Стремясь к безудержной производительности, мы должны отбросить экологические ограничения, чтобы раскрыть истинный промышленный потенциал планеты. Доступно ['concept_pd_toxoid_empire', империям токсоидов]"
  allow_wasteland_worlds: "§YОткрывает решение:§! $decision_pd_aw_wasteland_planet$ на неидеальных планетах"
  describe_wasteland_worlds: "Модификатор §Y$decision_pd_aw_wasteland_planet$§!:\n$t$- Максимальная пригодность: §Y60%§!\n$t$- $mod_planet_jobs_alloys_produces_mult$: §G100%§!\n$t$- $mod_planet_jobs_consumer_goods_produces_mult$: §G100%§!"
+ concept_pd_toxoid_empire: "Империя токсоидов"
+ concept_pd_toxoid_empires: "Империи токсоидов"
+ concept_pd_toxoid_empire_desc: "$concept_pd_toxoid_empire$ - это государство видов с классом «$TOX$» и следующими этиками:$NEW_LINE$- ['civic:civic_relentless_industrialists']$NEW_LINE$- ['civic:civic_corporate_relentless_industrialists']$NEW_LINE$- ['civic:civic_toxic_baths']$NEW_LINE$- ['civic:civic_hive_toxic_baths']$NEW_LINE$- ['civic:civic_machine_toxic_baths']$NEW_LINE$- ['civic:civic_corporate_toxic_baths']$NEW_LINE$- ['civic:origin_overtuned']"
 
 #Decisions
  decision_pd_aw_wasteland_planet: "Нерегулируемые промышленные стандарты"
