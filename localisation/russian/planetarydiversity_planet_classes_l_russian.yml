@@ -768,7 +768,7 @@
 ###Tooltips for Species Editor
  concept_pd_rare: "Редкая планета"
  concept_pd_rares: "редкие планеты"
- concept_pd_rares_desc: "- Пригодность соответствует родительскому классу\n- Низкий шанс появления\n- Есть планетарный модификатор с доп. эффектами\n- Доступны три уникальных планетарных постройки\n- Терраформирование в этот класс возможно, если взят бонус §YМеняющий миры§!"
+ concept_pd_rares_desc: "- Пригодность соответствует родительскому классу\n- Низкий шанс появления\n- Есть планетарный модификатор с доп. эффектами\n- Можно построить одну из трёх уникальных зон\n- Терраформирование в этот класс возможно, если взят бонус §YМеняющий миры§!"
  pd_tooltip_minerals: "£minerals£ §YМинералы§! от £job_miner£ $job_miner_plural$"
  pd_tooltip_energy: "£energy£ §YЭнергия§! от £job_technician£ техников"
  pd_tooltip_food: "£food£ §YПища§! от £job_farmer£ фермеров"
@@ -818,9 +818,7 @@
  #Uncommon Concepts
  concept_pd_uncommon: "Необычная планета"
  concept_pd_uncommons: "необычные планеты"
- concept_pd_uncommons_desc: "- Пригодность ниже, чем у обычных планет\n- Низкие шансы на появление\n- Есть уникальные кандидаты на терраформирование\n- Есть специальные планетарные модификаторы\n- Есть строения, которые могут быть улучшены после изучения технологий\n- Гарантированно пригодные миры могут появится с тем же классом"
-
- ###Maybe one day with autoconcepts - pc_pd_superhabitable_tooltip: "§YSuperhabitable Worlds§! are ['concept_pd_uncommons']\n- Planet size is between §G31-35§!\n- Habitability bonuses on other §YSuperhabitable Worlds§!\n- Can only be §YTerraformed§! between other §YSuperhabitable Worlds§!\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Pop Growth Speed: §G+10%§!\n- Building and District Cost: §R+25%§!\n- Habitability: §R-20%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_superhab_lab']\n$t$- ['concept_zone_pd_superhab_farm']\n$t$- ['concept_zone_pd_superhab_foundry']"
+ concept_pd_uncommons_desc: "- Пригодность ниже, чем у обычных планет\n- Низкие шансы на появление\n- Есть уникальные кандидаты на терраформирование\n- Есть специальные планетарные модификаторы\n- Можно построить одну из трёх уникальных зон\n- Вместо гарантированно пригодных миров появятся кандидаты на терраформирование"
 
  #Uncommon Tooltips
  pc_pd_superhabitable_tooltip: "§YСуперземли§! - это ['concept_pd_uncommons']\n- Размер в диапазоне §G31-35§!\n- Другие §Yсуперземли§! имеют повышенную пригодность при наличии приспособленности\n- Могут быть §Yтерраформированы§! только в другие §Yсуперземли§!\n- £district£ §Y$district_farming_plural$§!: §G+4§!\n- Скорость роста поселений: §G+10%§!\n- Стоимость постройки строений и районов: §R+25%§!\n- Пригодность: §R-20%§!\n- $rare_zone_warning$\n$t$- ['concept_zone_pd_superhab_lab']\n$t$- ['concept_zone_pd_superhab_farm']\n$t$- ['concept_zone_pd_superhab_foundry']"

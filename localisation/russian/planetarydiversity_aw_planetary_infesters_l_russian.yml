@@ -4,7 +4,7 @@
 #Civic
  civic_hive_pd_planetary_infesters: "Заражающий Рой"
  civic_hive_pd_planetary_infesters_desc: "Этот Разум Роя встраивается в естественную экосистему планеты, каждый мир становится его продолжением, расширяя его и без того большие владения."
- civic_tooltip_pd_planetary_infesters_effects: "Доступно строительство £building£ §Yузлов заражения§!\n- $building_pd_planet_infestor_desc$\n- Родной мир - $pc_hive$"
+ civic_tooltip_pd_planetary_infesters_effects: "Доступно строительство базовых £building£ §Yузлов заражения§!\n- $building_pd_planet_infestor_desc$\n- Родной мир - $pc_hive$"
 
 #Buildings
  building_pd_planet_infestor_desc: "§YУзлы заражения§! поэтапно проходят три этапа развития, в итоге превращая планету в §YМир-Улей§!."

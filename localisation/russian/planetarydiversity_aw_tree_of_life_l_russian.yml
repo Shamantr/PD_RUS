@@ -8,13 +8,13 @@
 
  #Concepts
  concept_pd_aw_tree_of_life: "$d_tree_of_life_home$"
- concept_pd_aw_tree_of_life_desc: "- $MOD_LOGISTIC_GROWTH_MULT$: §G+15%§!\n- $mod_planet_jobs_society_research_produces_mult$: §G+10%§!\n- $MOD_PLANET_HOUSING_ADD$: §G+10§!\n- $mod_district_farming_max$: §G+4§!\n- Содержание: 4 £food£ §Iпищи§!\n\n§L$d_tree_of_life_home_desc$§!"
+ concept_pd_aw_tree_of_life_desc: "- $MOD_LOGISTIC_GROWTH_MULT$: §G+15%§!\n- $mod_planet_jobs_society_research_produces_mult$: §G+10%§!\n- $MOD_PLANET_HOUSING_ADD$: §G+1000§!\n- $MOD_PLANET_MAX_DISTRICTS_ADD$: §R-1§!\n- Содержание: 5 ед. £food£ §Iпищи§!\n\n§L$d_tree_of_life_home_desc$§!"
  concept_pd_aw_tree_of_life_modifier: "$pd_aw_tree_of_life_home$"
  concept_pd_aw_tree_of_life_modifier_desc: "- ['concept_generator_district', £district£ $district_generator_plural$] не ограничены$NEW_LINE$- ['concept_mining_district', £district£ $district_mining_plural$] не ограничены$NEW_LINE$- ['concept_farming_district', £district£ $district_farming_plural$] не ограничены\n\n§L$pd_aw_tree_of_life_home_desc$§!"
  concept_pd_aw_tree_of_life_sapling: "$d_pd_aw_tree_of_life_colony$"
- concept_pd_aw_tree_of_life_sapling_desc: "- $MOD_LOGISTIC_GROWTH_MULT$: §G+10%§!\n- $mod_planet_jobs_society_research_produces_mult$: §G+10%§!\n- $MOD_PLANET_HOUSING_ADD$: §G+5§!\n- $mod_district_farming_max$: §G+2§!\n- Содержание: 20 £food£ §Iпищи§!\n- $MOD_PLANET_MAX_DISTRICTS_ADD$: §R-1§!\n\n§L$d_tree_of_life_colony_desc$§!"
- concept_transplant_pd_aw_tree_of_life: "$decision_pd_replant_aw_tree_of_life$"
- concept_transplant_pd_aw_tree_of_life_desc: "Высадить Древо Жизни в этом мире.\n\n§L$decision_pd_replant_aw_tree_of_life_desc$§!"
+ concept_pd_aw_tree_of_life_sapling_desc: "- $MOD_LOGISTIC_GROWTH_MULT$: §G+10%§!\n- $mod_planet_jobs_society_research_produces_mult$: §G+10%§!\n- $MOD_PLANET_HOUSING_ADD$: §G+500§!\n- $mod_district_farming_max_add$: §G+2§!\n- $MOD_PLANET_MAX_DISTRICTS_ADD$: §R-1§!\n- Содержание: 20 ед. £food£ §Iпищи§!\n\n§L$d_tree_of_life_colony_desc$§!"
+ concept_transplant_pd_aw_tree_of_life: "$decision_pd_aw_replant_tree_of_life$"
+ concept_transplant_pd_aw_tree_of_life_desc: "Высадить Древо Жизни в этом мире.\n\n§L$decision_pd_aw_replant_tree_of_life_desc$§!"
  concept_pd_aw_tree_of_life_holding: "$holding_tree_of_life_sapling$"
  concept_pd_aw_tree_of_life_holding_desc: "- $MOD_MONTHLY_LOYALTY_GAIN$: §G+1§!\n- $MOD_POP_ENVIRONMENT_TOLERANCE$: §G+10%§!\n- £food£ Пища от £job_farmer£ ['concept_farmer', фермеров]: §G+1§!\n- Должности £mod_job_ranger_add£ ['concept_overlord_arborist', древоведов сюзерена]: §G+1§!\n\n§L$holding_tree_of_life_sapling_desc$§!"
 
@@ -63,17 +63,17 @@
  pd_no_lifetree_arcology_desc: "Эта планета - один сплошной город. Она непригодна для существования Древа Жизни."
 
 #Decisions
- decision_pd_replant_aw_tree_of_life: "Посадить Древо Жизни"
- decision_pd_replant_aw_tree_of_life_desc: "Чтобы Улей процветал, мы должны посадить здесь саженец Великого Древа Жизни."
+ decision_pd_aw_replant_tree_of_life: "Посадить Древо Жизни"
+ decision_pd_aw_replant_tree_of_life_desc: "Чтобы Улей процветал, мы должны посадить здесь саженец Великого Древа Жизни."
  decision_pd_aw_bloom_tree_of_life: "Помочь Древу Жизни расцвести"
  decision_pd_aw_bloom_tree_of_life_desc: "Чтобы побудить Древо Жизни к цветению, требуется немало времени и ресурсов, но это позволит раскрыть его истинный потенциал."
- decision_pd_aw_bloom_tree_of_life_tooltip: "Планета преобразится в §Yцветущий $pc_pd_megaflora_hive_bloomed$§!.\n\nКаждый район будет предоставлять удвоенное количество £pop£ §Yдолжностей§! и £housing£ §Yжилья§!."
+ decision_pd_aw_bloom_tree_of_life_tooltip: "Эта планета преобразится в §Yидеальный мир§!, а его §Y$d_pd_aw_tree_of_life_home$§! превратится в §Y$d_pd_aw_tree_of_life_bloomed$§!."
 
 #Ascension Perk
  ap_pd_tree_of_life_bloomed: "Цветущие миры Древа Жизни"
  ap_pd_tree_of_life_bloomed_desc: "Мы можем заставить каждое Великое Древо зацвести, помочь ему раскрыть свой истинный потенциал."
- allow_tree_of_life_bloomed: "§HОткрывает решение:§! $decision_pd_aw_bloom_tree_of_life$"
- describe_tree_of_life_bloomed_worlds: "§YЦветущий $pc_pd_megaflora_hive_bloomed$§! - это особый класс планет, пригодный лишь для поселений, относящихся к Улью, но способный поддерживать неограниченное количество £district£ §Yэнергетических§!, §Yдобывающих§! и §Yаграрных§! районов. Каждый район предоставляет удвоенное количество £pop£ §Yдолжностей§! и £housing£ §Yжилья§!. £pop£ §YПоселения§!, проживающие на §Yцветущих мирах-Ульях Древа Жизни§!, производят на §G10%§! больше §Yресурсов§!"
+ allow_tree_of_life_bloomed: "§HРешение:§! $decision_pd_aw_bloom_tree_of_life$"
+ describe_tree_of_life_bloomed_worlds: "Планеты с особенностью «§Y$d_pd_aw_tree_of_life_bloomed$§!» преобразуются в §Yидеальные миры§!, пригодные для любых £pop£ видов; эффективность должностей повышается на §G10%§!. §Y$d_pd_aw_tree_of_life_bloomed$§! предоставляет §G+2000§! £housing£ §Yжилья§! и должностей £pop£ §Yсмотрителей выводка§!, повышает эффективность должностей на §G20%§!, а также делает планету неуязвимой к урону от орбитальных бомбардировок."
 
 #Holdings
  holding_pd_aw_tree_of_life_sapling: "Саженец Древа Жизни"
@@ -81,8 +81,8 @@
 
 #Arcology - With Arc Sub Mod
  district_pd_flora_hive: "$district_hive$"
- district_pd_flora_hive_desc: "$district_hive_plural$"
- district_pd_flora_hive_plural: "$district_hive_desc$"
+ district_pd_flora_hive_desc: "$district_hive_desc$"
+ district_pd_flora_hive_plural: "$district_hive_plural$"
  district_pd_flora_hive_industrial: "Промышленный район"
  district_pd_flora_hive_industrial_desc: "В этих высоких и обширных районах, полных плавильных печей и фабрик, сырьё постоянно перерабатывается в востребованную продукцию."
  district_pd_flora_hive_industrial_plural: "Промышленные районы"
@@ -120,4 +120,4 @@
  mod_job_pd_tol_naval_admin_gestalt_add: "Должности «$job_pd_tol_naval_admin_gestalt$»"
  mod_job_pd_tol_naval_admin_gestalt_per_pop: "§G+1§! должность логистического дрона за каждые $VALUE$ поселений"
  mod_job_pd_tol_naval_admin_gestalt_per_pop_short: "\n§G+1§! £mod_job_pd_tol_naval_admin_gestalt_add£ за каждые $VALUE$ £pop£"
- job_pd_tol_naval_admin_gestalt_effect_desc: "£job_pd_tol_naval_admin_gestalt£ логистические дроны повышают эффективность функционирования Флота, расходуя £minerals£ §Yминералы§!, но производя £society£ §Yсоциологические исследования§! и £mod_country_naval_cap_add£ §Y$MOD_COUNTRY_NAVAL_CAP_ADD$§!."
+ job_pd_tol_naval_admin_gestalt_effect_desc: "£job_pd_tol_naval_admin_gestalt£ логистические дроны повышают эффективность функционирования Флота, расходуя на это £minerals£ §Yминералы§! и £energy£ §Yэнергию§!. Они также производят £society£ §Yсоциологические исследования§!, £mod_country_naval_cap_add£ §Y$MOD_COUNTRY_NAVAL_CAP_ADD$§! и создают £defense_army£ §Yоборонительные армии§!."

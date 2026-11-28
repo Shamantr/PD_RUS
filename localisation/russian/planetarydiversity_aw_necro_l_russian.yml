@@ -42,20 +42,20 @@
 #Decision
  decision_pd_aw_necro_planet: "Построить Некрополь"
  decision_pd_aw_necro_planet_desc: "Этот мир жаждет стать просторным храмом, в котором будет звучать шёпот нашего наследия, во веки веков."
- decision_pd_aw_necro_planet_effects_short: "Планета получит модификатор §Y$district_pd_aw_necro$§!."
+ decision_pd_aw_necro_planet_effects_short: "Если этот населённый мир не экуменополис, то после преобразования он станет §Yопустошённым§!.\nПланета получит модификатор «§Y$pd_aw_necro_planet$§!» и особенность «§Y$d_pd_necro_deposit$§!»."
  decision_pd_aw_necro_planet_cleanup: "Снести Некрополь"
  decision_pd_aw_necro_planet_cleanup_desc: "Мы должны убрать храмы и гробницы, оставленные прежними хозяевами этой планеты."
  decision_pd_aw_necro_planet_cleanup_effects_short: "Модификатор §Y$pd_aw_necro_planet$§! будет удалён."
 
 #Modifiers
  pd_aw_necro_planet: "Некрополь"
- pd_aw_necro_planet_tooltip: "£unity£ $unity$ от [GetAdministratorPluralWithIcon]: §G+0.5§!\n$MOD_PLANET_ORBITAL_BOMBARDMENT_DAMAGE$: §G-25%§!\n$MOD_POP_GROWTH_SPEED_REDUCTION$ на §R10%§!"
+ pd_aw_necro_planet_tooltip: "$MOD_PLANET_ORBITAL_BOMBARDMENT_DAMAGE$: §G-25%§!\n$MOD_LOGISTIC_GROWTH_MULT$: §G+10%§!\n$MOD_POP_BONUS_WORKFORCE_MULT$: §G+10%§!\n$mod_planet_jobs_unity_produces_mult$: §G+25%§!\n$mod_planet_farmers_food_produces_mult$: §R-50%§!"
  pd_aw_necro_planet_desc: "Этот мир жаждет стать просторным храмом, в котором будет звучать шепот нашего наследия, во веки веков."
  pd_aw_necro_city_planet: "$pd_aw_necro_planet$"
  pd_aw_necro_city_planet_desc: "$pd_aw_necro_planet_desc$"
- pd_aw_necro_city_planet_tooltip: "£unity£ $unity$ от [GetAdministratorPluralWithIcon]: §G+0.5§!\n$MOD_PLANET_ORBITAL_BOMBARDMENT_DAMAGE$: §G-25%§!\n$MOD_POP_GROWTH_SPEED_REDUCTION$ на §R10%§!"
+ pd_aw_necro_city_planet_tooltip: "$MOD_PLANET_ORBITAL_BOMBARDMENT_DAMAGE$: §G-25%§!\n$MOD_LOGISTIC_GROWTH_MULT$: §G+10%§!\n$MOD_POP_BONUS_WORKFORCE_MULT$: §G+10%§!\n$mod_planet_jobs_unity_produces_mult$: §G+25%§!"
  pd_necro_planet: "Некрополь"
- pd_necro_planet_tooltip: "£unity£ $unity$ от [GetAdministratorPluralWithIcon]: §G+0.5§!\n$MOD_PLANET_ORBITAL_BOMBARDMENT_DAMAGE$: §G-25%§!\n$MOD_POP_GROWTH_SPEED_REDUCTION$ на §R10%§!"
+ pd_necro_planet_tooltip: "$MOD_PLANET_ORBITAL_BOMBARDMENT_DAMAGE$: §G-25%§!\n$MOD_LOGISTIC_GROWTH_MULT$: §G+10%§!\n$MOD_POP_BONUS_WORKFORCE_MULT$: §G+10%§!\n$mod_planet_jobs_unity_produces_mult$: §G+25%§!\n$mod_planet_farmers_food_produces_mult$: §R-50%§!"
  pd_necro_planet_desc: "Этот мир - один большой храм. Здесь звучит шёпот нашего наследия, во веки веков."
 
 #Acension Perk
