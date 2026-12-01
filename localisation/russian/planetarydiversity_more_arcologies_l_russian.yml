@@ -49,7 +49,7 @@
  mod_job_pd_capital_bio_politician_add: "Должности «$job_pd_capital_bio_politician$»"
  mod_job_pd_capital_bio_politician_per_pop: "§G+1§! должность биополитика за каждые $VALUE$ поселений"
  mod_job_pd_capital_bio_politician_per_pop_short: "\n§G+1§! £mod_job_pd_capital_bio_politician_add£ за $VALUE$ £pop£"
- job_pd_capital_bio_effect_desc: "$job_pd_capital_bio_politician$ $job_pd_capital_bio_politician_plural$ используют £consumer_goods£ §Yтовары массового спроса§!, создают £unity£ §Yединство§! и увеличивают §Yпродуктивность дронов§!"
+ job_pd_capital_bio_effect_desc: "$job_pd_capital_bio_politician$ $job_pd_capital_bio_politician_plural$ используют £consumer_goods£ §Yтовары массового спроса§!, создают £unity£ §Yединство§! и увеличивают §Yпродуктивность единиц§!"
  #Rogue Rangers
  job_pd_robo_ranger: "Единица-рейнджер"
  job_pd_robo_ranger_plural: "Единицы-рейнджеры"
@@ -61,7 +61,7 @@
 
 #Buildings
  building_pd_rogue_council: "Совет биополитиков"
- building_pd_rogue_council_desc: "Если позволить некоторым подопечным играть роль лидера, то это поможет удовлетворить их биологическую потребность в социальной иерархии. Тщательно подобранная для создания 'политического тупика' иллюзия власти помогает сосредоточиться на других подопечных и освобождает время для наших дронов, чтобы лучше их побаловать."
+ building_pd_rogue_council_desc: "Если позволить некоторым подопечным играть роль лидера, то это поможет удовлетворить их биологическую потребность в социальной иерархии. Тщательно подобранная для создания «политического тупика» иллюзия власти помогает сосредоточиться на других подопечных и освобождает время для наших дронов, чтобы лучше их побаловать."
  building_navel_base: "Отделение Флота"
  building_navel_base_desc: "Планетарная военная база, предназначенная для поддержки Флота."
  building_navel_command: "Центр командования Флотом"

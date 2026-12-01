@@ -4,7 +4,7 @@
 #AP
 ap_pd_shroud_worlds: "Фазирование Покрова"
 ap_pd_shroud_worlds_desc: "Завеса между материальным миром и Покровом куда слабее, чем кажется. Сконцентрировав достаточно псионических сил в одном месте, мы сможем ослабить существующие барьеры и создать миры, подвластные обоим измерениям."
-allow_shroud_worlds: "§YРешение:§! $decision_pd_aw_shroud_planet$ не-идеальных планет"
+allow_shroud_worlds: "§YРешение:§! $decision_pd_aw_shroud_planet$"
 describe_shroud_worlds: "Модификатор §Y$decision_pd_aw_shroud_planet$§!:\n$t$- Поселения £pop£ §Gпсиоников§!:\n- $mod_planet_psionic_jobs_produces_mult$: §G+10%§!\n- $MOD_POP_HAPPINESS$: §G+10%§!\n\nПоселения £pop£ §Yне-псиоников§!:\n- £mod_pop_environment_tolerance£ §YПригодность§! планеты: §R-50%§!\n- $MOD_POP_HAPPINESS$: §R-25%§!\n- $MOD_LOGISTIC_GROWTH_MULT$: §R-25%§!"
 
 #Decisions

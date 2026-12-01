@@ -495,3 +495,6 @@
  building_pd_nitrogen_cryonics_sanctuary_desc: "Естественный холод этого мира способен сохранить что угодно, что привлекает клиентов и туристов со всей галактики."
 
  tankbound_species_class_requirement: "Вид имеет портрет, связанный с признаком  ['trait:trait_tankbound']:\n$t$$BULLET_POINT$§Y$AQUATIC$§!\n$t$$BULLET_POINT$§Y$CRYO$§!\n$t$$BULLET_POINT$§Y$INF$§!\n$t$$BULLET_POINT$§Y$NECROID$§!\n$t$$BULLET_POINT$§Y$TOX$§!"
+ habitat_desc_pc_pd_methane:0 "вблизи метановых морей"
+ habitat_desc_pc_pd_ammonia:0 "на аммиачных берегах"
+ habitat_desc_pc_pd_nitrogen:0 "среди азотных гейзеров"

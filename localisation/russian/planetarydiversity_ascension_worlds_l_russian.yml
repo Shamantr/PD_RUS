@@ -46,7 +46,7 @@
  #Modifiers
  pd_wasteland_planet: "Промышленная пустошь"
  pd_wasteland_planet_desc: "Забота об окружающей среде только сдерживает нас. Игнорируя состояние естественной экосистемы планеты, мы раскроем ее истинный промышленный потенциал."
- pd_wasteland_planet_tooltip: "Строительство £district£ §Yэнергетических§! и §Yдобывающих§! районов более не ограничено"
+ pd_wasteland_planet_tooltip: "$pd_aw_wasteland_planet_tooltip$"
  pd_aw_wasteland_planet: "Промышленная пустошь"
  pd_aw_wasteland_planet_desc: "$decision_pd_wasteland_planet_desc$"
  pd_aw_wasteland_planet_tooltip: "$MOD_POP_BONUS_WORKFORCE_MULT$: §G+10%§!\n$mod_planet_jobs_alloys_produces_mult$: §G+100%§!\n$mod_planet_jobs_consumer_goods_produces_mult$: §G+100%§!\n$MOD_HABITABILITY_CEIL$: §R-40%§!\n$mod_planet_farmers_food_produces_mult$: §R-200%§!"
